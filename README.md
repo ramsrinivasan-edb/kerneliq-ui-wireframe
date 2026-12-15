@@ -6,7 +6,7 @@ The source of truth is `../docs/requirements.md`, including Appendix A. The flat
 
 ## Run it
 
-Open `studio-style/index.html` in a browser. There is no build step, no package manager and no framework.
+Open `index.html` in a browser. There is no build step, no package manager and no framework.
 
 Fonts load from Google Fonts when you are online. Offline, the page falls back to system fonts.
 

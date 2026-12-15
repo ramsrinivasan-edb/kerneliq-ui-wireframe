@@ -11,7 +11,7 @@
     document.getElementById("view").innerHTML = '<p class="empty"><strong>The sample data did not load.</strong> ' +
       "This page reads js/sample-data.js. Check that the file is next to js/app.js. " +
       "You can also run <code>python3 -m http.server</code> in the project folder and visit " +
-      "<code>http://localhost:8000/studio-style/</code>.</p>";
+      "<code>http://localhost:8000/</code>.</p>";
     return;
   }
   window.addEventListener("error", function (e) {
