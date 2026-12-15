@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KernelIQ UI wireframe</title>
+  <!-- Fonts load from Google Fonts when online. The stacks in css/tokens.css cover offline use. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the KernelIQ page</a>
+
+  <!-- Wireframe controls. Not part of the product. -->
+  <section class="wf-controls" aria-label="Wireframe controls, not part of the product">
+    <p class="wf-controls__label">Wireframe controls. Not part of the product.</p>
+    <fieldset class="wf-group">
+      <legend>Edition</legend>
+      <label><input type="radio" name="edition" value="18"> PG 18</label>
+      <label><input type="radio" name="edition" value="19" checked> PG 19</label>
+    </fieldset>
+    <fieldset class="wf-group">
+      <legend>Role</legend>
+      <label><input type="radio" name="role" value="dba" checked> DBA</label>
+      <label><input type="radio" name="role" value="readonly"> Read only</label>
+    </fieldset>
+    <button type="button" class="btn btn--quiet" id="reset">Reset sample data</button>
+  </section>
+
+  <div class="frame">
+    <!-- Hybrid Manager shell placeholder -->
+    <div class="shell-top" role="presentation">
+      <span class="shell-label">Hybrid Manager shell (placeholder)</span>
+      <span class="shell-top__hint">Top bar</span>
+    </div>
+    <div class="frame__row">
+      <div class="shell-side" role="presentation">
+        <span class="shell-side__hint">Side navigation</span>
+        <span class="shell-bar"></span><span class="shell-bar"></span><span class="shell-bar"></span><span class="shell-bar"></span>
+      </div>
+
+      <!-- The only new part: one KernelIQ page -->
+      <main class="page" id="main">
+        <header class="page__head">
+          <h1>KernelIQ</h1>
+          <p class="lede">Advice for your database, with the reason and an undo for every change.</p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="KernelIQ screens">
+          <button role="tab" id="tab-start" aria-controls="panel-start" data-tab="start">Getting started</button>
+          <button role="tab" id="tab-attention" aria-controls="panel-attention" data-tab="attention">Needs attention</button>
+          <button role="tab" id="tab-did" aria-controls="panel-did" data-tab="did">What KernelIQ did</button>
+          <button role="tab" id="tab-autonomy" aria-controls="panel-autonomy" data-tab="autonomy">Autonomy</button>
+        </div>
+
+        <p class="sr-only" role="status" aria-live="polite" id="live"></p>
+
+        <section role="tabpanel" id="panel-start" aria-labelledby="tab-start" tabindex="0"></section>
+        <section role="tabpanel" id="panel-attention" aria-labelledby="tab-attention" tabindex="0"></section>
+        <section role="tabpanel" id="panel-did" aria-labelledby="tab-did" tabindex="0"></section>
+        <section role="tabpanel" id="panel-autonomy" aria-labelledby="tab-autonomy" tabindex="0"></section>
+      </main>
+    </div>
+  </div>
+
+  <div class="banner" role="note">
+    Wireframe for discussion. Not a product demo and not a commitment. What ships, and when, may differ.
+  </div>
+
+  <script src="js/sample-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

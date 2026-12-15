@@ -1,0 +1,84 @@
+/* Design tokens for the studio style version. Restyle here and nowhere else.
+   Values follow the look of the EDB Postgres Distributed Studio site. */
+:root {
+  /* Studio palette */
+  --teal: #0A8A8A;          /* studio accent: borders and fills */
+  --teal-strong: #087878;   /* accent for text and button fills, for contrast */
+  --teal-deep: #066060;     /* hover */
+  --teal-tint: #EEF7F7;     /* soft fills */
+  --white: #FFFFFF;
+
+  /* Text */
+  --text: #595959;          /* body, 65% black */
+  --heading: #4D4D4D;
+  --text-secondary: #6B6B6B; /* meta text, darker than the site for contrast */
+  --text-on-primary: #FFFFFF;
+
+  /* Wireframe only greys (shell placeholder, controls bar, greyed items) */
+  --grey-100: #F2F3F4;
+  --grey-200: #E3E5E7;
+  --grey-400: #B7BCC0;
+  --grey-600: #5F666B;
+
+  /* Roles */
+  --surface: var(--white);
+  --surface-soft: var(--teal-tint);
+  --hairline: #D1D5DB;
+  --primary: var(--teal-strong);
+  --deep: var(--teal-deep);
+  --accent: var(--teal);
+  --slate: #8C959B;
+  --focus-ring: #066060;
+  --bar-before: #9CA3AF;
+  --bar-after: var(--teal-strong);
+  --icon-bg: #F5F5F5;
+  --icon-border: #E5E5E5;
+
+  /* Page background: mint, lilac and light blue, as on the site */
+  --bg: linear-gradient(90deg, rgba(236, 253, 245, 0.9), rgba(245, 236, 253, 0.9), rgba(239, 246, 255, 0.9));
+
+  /* Fonts */
+  --font-text: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-heading: "Space Grotesk", "Source Sans 3", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Type scale */
+  --fs-caption: 0.75rem;
+  --fs-small: 0.875rem;
+  --fs-body: 1rem;
+  --fs-h3: 1rem;
+  --fs-h2: 1.5rem;
+  --fs-h1: 1.25rem;
+  --lh-body: 1.5;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 8px;
+  --radius-pill: 6px;
+  --radius-icon: 4px;
+
+  /* Shadows (allowed in this version only) */
+  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lift: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  --border: 1px solid var(--hairline);
+  --border-dashed: 1px dashed var(--grey-400);
+  --focus-outline: 3px solid var(--focus-ring);
+
+  /* Layout */
+  --content-max: 76rem;
+  --sidebar-w: 12rem;
+  --topbar-h: 3rem;
+  --left-w: 22rem;
+  --banner-space: 5.5rem;
+}
